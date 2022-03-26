@@ -1,5 +1,7 @@
 Hammer is a [BrackeysBot](https://github.com/BrackeysBot/BrackeysBot) plugin which provides staff with the ability to warn/mute/ban members, as well as manage those infractions.
 
+It also introduces features for members to report rule-breaking messages without pinging Staff.
+
 ## Dependencies
 This plugin requires [BrackeysBot.Core](https://github.com/BrackeysBot/BrackeysBot.Core) 1.0.0.
 
